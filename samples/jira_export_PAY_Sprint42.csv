@@ -1,0 +1,42 @@
+Issue key,Issue id,Issue Type,Summary,Status,Priority,Assignee,Reporter,Created,Updated,Sprint,Story point estimate,Parent,Parent summary,Labels
+PAY-1201,50100,Epic,Checkout redesign,In Progress,High,,Priya Nair,11/Sep/26 9:00 AM,30/Nov/26 9:00 AM,,,,,payments
+PAY-1202,50101,Epic,Fraud & compliance,In Progress,High,,Priya Nair,20/Oct/26 9:00 AM,28/Nov/26 9:00 AM,,,,,payments
+PAY-1203,50102,Epic,Refunds automation,In Progress,High,,Priya Nair,06/Oct/26 9:00 AM,29/Nov/26 9:00 AM,,,,,payments
+PAY-1204,50103,Epic,Merchant dashboard,In Progress,High,,Priya Nair,13/Oct/26 9:00 AM,30/Nov/26 9:00 AM,,,,,payments
+PAY-1205,50104,Epic,Platform reliability,In Progress,High,,Priya Nair,08/Sep/26 9:00 AM,30/Nov/26 9:00 AM,,,,,payments
+PAY-1304,50106,Story,New one-page checkout layout,To Do,Medium,Mei Chen,Priya Nair,20/Aug/26 3:11 AM,29/Nov/26 9:31 PM,PAY Sprint 42,3,PAY-1201,Checkout redesign,payments
+PAY-1305,50107,Story,Saved cards on checkout,Ready for Release,Medium,Sara Lindqvist,Priya Nair,25/Nov/26 10:30 PM,28/Nov/26 10:57 AM,PAY Sprint 42,3,PAY-1201,Checkout redesign,payments
+PAY-1308,50108,Story,Apple Pay and Google Pay buttons,Blocked,Medium,Ravi Mehta,Priya Nair,01/Nov/26 2:34 PM,28/Nov/26 8:22 PM,PAY Sprint 42,5,PAY-1201,Checkout redesign,payments
+PAY-1309,50109,Bug,Address field loses focus on mobile,To Do,High,Lena Fischer,Priya Nair,25/Nov/26 7:46 AM,28/Nov/26 1:04 PM,PAY Sprint 42,2,PAY-1201,Checkout redesign,payments
+PAY-1311,50110,Story,Checkout analytics events,In Testing,Medium,Tom Becker,Priya Nair,22/Oct/26 7:21 PM,27/Nov/26 7:45 AM,PAY Sprint 42,5,PAY-1201,Checkout redesign,payments
+PAY-1313,50111,Task,A/B test setup for new checkout,In Testing,Low,Lena Fischer,Priya Nair,19/Nov/26 6:56 PM,25/Nov/26 11:28 PM,PAY Sprint 42,2,PAY-1201,Checkout redesign,payments
+PAY-1317,50112,Story,Order summary accessibility fixes,In Review,Medium,Omar Haddad,Priya Nair,19/Nov/26 3:27 AM,27/Nov/26 11:43 PM,PAY Sprint 42,3,PAY-1201,Checkout redesign,payments
+PAY-1319,50113,Bug,Promo code not applied twice,Done,Highest,Omar Haddad,Priya Nair,26/Nov/26 3:07 AM,26/Nov/26 8:07 AM,PAY Sprint 42,2,PAY-1201,Checkout redesign,payments
+PAY-1323,50114,Story,3-D Secure 2 challenge flow,Code Review,Medium,Ana Costa,Priya Nair,29/Oct/26 11:56 PM,21/Nov/26 8:52 PM,PAY Sprint 42,3,PAY-1202,Fraud & compliance,payments
+PAY-1327,50115,Story,Fraud rule audit log,In Progress,Medium,Sara Lindqvist,Priya Nair,06/Aug/26 12:19 AM,25/Nov/26 5:40 PM,PAY Sprint 42,5,PAY-1202,Fraud & compliance,payments
+PAY-1329,50116,Task,PCI log masking,In Progress,Medium,Sara Lindqvist,Priya Nair,29/Jul/26 10:33 PM,28/Nov/26 12:43 PM,PAY Sprint 42,8,PAY-1202,Fraud & compliance,payments
+PAY-1332,50117,Story,Velocity checks for card testing,In Progress,High,Tom Becker,Priya Nair,21/Oct/26 10:10 PM,29/Nov/26 8:26 AM,PAY Sprint 42,3,PAY-1202,Fraud & compliance,payments
+PAY-1334,50118,Bug,False declines on Amex,In Progress,Low,Tom Becker,Priya Nair,05/Oct/26 11:01 PM,27/Nov/26 11:03 AM,PAY Sprint 42,2,PAY-1202,Fraud & compliance,payments
+PAY-1338,50119,Story,Chargeback evidence upload,Done,Low,Tom Becker,Priya Nair,23/Nov/26 7:28 AM,29/Nov/26 3:46 AM,PAY Sprint 42,1,PAY-1202,Fraud & compliance,payments
+PAY-1340,50120,Task,Annual PCI scan remediation,To Do,Medium,Omar Haddad,Priya Nair,08/Nov/26 7:26 PM,25/Nov/26 1:56 PM,PAY Sprint 42,2,PAY-1202,Fraud & compliance,payments
+PAY-1344,50121,Story,Self-service refund API,Blocked,Low,Ana Costa,Priya Nair,16/Nov/26 11:34 PM,26/Nov/26 1:11 AM,PAY Sprint 42,1,PAY-1203,Refunds automation,payments
+PAY-1348,50122,Story,Partial refunds in dashboard,Ready for Release,Highest,Omar Haddad,Priya Nair,08/Oct/26 9:13 AM,29/Nov/26 10:08 AM,PAY Sprint 42,8,PAY-1203,Refunds automation,payments
+PAY-1349,50123,Bug,Refund API timeout on large orders,To Do,Highest,Ravi Mehta,Priya Nair,18/Nov/26 9:09 AM,28/Nov/26 4:12 AM,PAY Sprint 42,2,PAY-1203,Refunds automation,payments
+PAY-1350,50124,Story,Refund status webhooks,Done,Low,Omar Haddad,Priya Nair,23/Oct/26 10:22 PM,21/Nov/26 4:11 PM,PAY Sprint 42,2,PAY-1203,Refunds automation,payments
+PAY-1352,50125,Task,Ledger reconciliation job,In Progress,High,Ana Costa,Priya Nair,27/Aug/26 7:28 AM,23/Nov/26 12:20 PM,PAY Sprint 42,5,PAY-1203,Refunds automation,payments
+PAY-1353,50126,Story,Refund email notifications,Done,Highest,Mei Chen,Priya Nair,17/Nov/26 11:54 PM,24/Nov/26 9:32 PM,PAY Sprint 42,1,PAY-1203,Refunds automation,payments
+PAY-1357,50127,Bug,Currency rounding on refunds,In Testing,Low,Lena Fischer,Priya Nair,30/Sep/26 1:59 AM,24/Nov/26 12:00 AM,PAY Sprint 42,2,PAY-1203,Refunds automation,payments
+PAY-1360,50128,Story,Payout schedule page,Done,High,Lena Fischer,Priya Nair,17/Aug/26 8:03 PM,29/Nov/26 2:50 PM,PAY Sprint 42,1,PAY-1204,Merchant dashboard,payments
+PAY-1362,50129,Story,Settlement report export,In Progress,Medium,Lena Fischer,Priya Nair,07/Aug/26 10:48 PM,23/Nov/26 4:49 AM,PAY Sprint 42,5,PAY-1204,Merchant dashboard,payments
+PAY-1363,50130,Story,Dispute list filters,Done,High,Tom Becker,Priya Nair,18/Oct/26 12:44 PM,28/Nov/26 9:19 PM,PAY Sprint 42,5,PAY-1204,Merchant dashboard,payments
+PAY-1366,50131,Bug,Dashboard slow for large merchants,Code Review,Low,Lena Fischer,Priya Nair,25/Oct/26 6:41 AM,29/Nov/26 11:17 AM,PAY Sprint 42,1,PAY-1204,Merchant dashboard,payments
+PAY-1370,50132,Story,Role-based access for merchant staff,Code Review,Medium,Ravi Mehta,Priya Nair,22/Oct/26 8:17 AM,21/Nov/26 8:49 AM,PAY Sprint 42,3,PAY-1204,Merchant dashboard,payments
+PAY-1372,50133,Task,Dashboard usage tracking,To Do,Medium,Sara Lindqvist,Priya Nair,24/Nov/26 2:14 AM,28/Nov/26 1:36 PM,PAY Sprint 42,5,PAY-1204,Merchant dashboard,payments
+PAY-1376,50134,Story,Invoice PDF redesign,Done,High,Tom Becker,Priya Nair,20/Nov/26 3:06 PM,28/Nov/26 10:05 AM,PAY Sprint 42,3,PAY-1204,Merchant dashboard,payments
+PAY-1380,50135,Task,Idempotency keys for retries,Blocked,High,Sara Lindqvist,Priya Nair,29/Sep/26 8:35 AM,30/Nov/26 1:40 AM,PAY Sprint 42,3,PAY-1205,Platform reliability,payments
+PAY-1383,50136,Bug,Webhook retries flood queue,In Progress,Medium,Tom Becker,Priya Nair,20/Nov/26 5:12 AM,28/Nov/26 9:35 PM,PAY Sprint 42,3,PAY-1205,Platform reliability,payments
+PAY-1387,50137,Task,Upgrade payment SDK to v5,In Testing,Medium,Omar Haddad,Priya Nair,08/Nov/26 6:50 PM,29/Nov/26 10:27 PM,PAY Sprint 42,3,PAY-1205,Platform reliability,payments
+PAY-1390,50138,Story,Status page integration,In Review,Low,Tom Becker,Priya Nair,18/Nov/26 12:24 PM,26/Nov/26 8:45 AM,PAY Sprint 42,5,PAY-1205,Platform reliability,payments
+PAY-1392,50139,Task,Alerting for gateway latency,In Progress,Medium,Tom Becker,Priya Nair,28/Oct/26 3:02 AM,20/Nov/26 11:23 PM,PAY Sprint 42,3,PAY-1205,Platform reliability,payments
+PAY-1395,50140,Bug,Intermittent 502 on token service,In Review,Medium,Mei Chen,Priya Nair,15/Nov/26 10:04 PM,26/Nov/26 5:09 PM,PAY Sprint 42,1,PAY-1205,Platform reliability,payments
+PAY-1398,50141,Task,Load test before peak season,In Progress,High,Tom Becker,Priya Nair,31/Oct/26 1:48 AM,23/Nov/26 7:23 AM,PAY Sprint 42,1,PAY-1205,Platform reliability,payments
