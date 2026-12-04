@@ -8,6 +8,22 @@ https://sprint-sense.netlify.app/
 
 SprintSense turns our XGBoost model into a tool a project manager can use without any data-science skills. The PM exports the current sprint from Jira as a CSV file and drops it into SprintSense. The app matches the Jira columns automatically and asks for the sprint start date, end date and the date to analyse "as of". It then calculates the same seven inputs the model was trained on and scores every open task, all inside the browser. Each task gets a probability of finishing late and a risk level: Likely late (70% or more), Watch (50–69%) or On track (under 50%). The Overview shows a sprint forecast, the riskiest tasks with reasons in plain words and a suggested next step, and short insights about bottlenecks and stale work. From there the PM can add follow-ups to an action plan, check the Board and Team views, and download a status report for stakeholders. No data is uploaded to any server.
 
+## Original Data Source
+The original data was obtained from the TAWOS dataset.
+
+The prepared dataset (Final_Sprint_Dataset.csv) and Sprint.csv are available in the ml/input/ folder.
+
+Due to their large file sizes, Issue.csv and Change_Log.csv are not included in this repository.
+
+To reproduce the full data preparation process:
+
+Download the original TAWOS database from the official repository.
+Import the database into MySQL.
+Export the Issue, Sprint and Change_Log tables as CSV files.
+Place the CSV files in the input location specified in the combined Jupyter notebook.
+Run the data preparation and modelling sections of the notebook.
+
+
 See GUIDE.md for what every screen does and how the model is used.
 
 ## Run it
