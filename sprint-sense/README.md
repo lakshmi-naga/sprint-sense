@@ -1,7 +1,6 @@
 # SprintSense
 
 A web app that helps project managers spot sprint tasks likely to finish late, see why, plan actions and share a status report.
-MAI104 AI Project Management, Group 8.
 
 See GUIDE.md for what every screen does and how the model is used.
 
