@@ -1,0 +1,56 @@
+# SprintSense
+
+A web app that helps project managers spot sprint tasks likely to finish late, see why, plan actions and share a status report.
+MAI104 AI Project Management, Group 8.
+
+See GUIDE.md for what every screen does and how the model is used.
+
+## Run it
+
+**Quickest:** double-click `dist/sprintsense.html`. It opens in any browser, works offline, and includes the sample workspace.
+
+**As a website** (for hosting, e.g. GitHub Pages or Netlify): upload the contents of `dist/web/`.
+To try that version locally:
+```
+cd dist/web
+python -m http.server 8000
+```
+then open http://localhost:8000
+
+## Folder layout
+```
+app/
+  index.template.html   page layout and styles
+  app.js                all app logic (screens, import, risk engine, reports)
+data/
+  model.json            trained model in browser format (made by ml/export_for_web.py)
+  tawos.json            sample workspace data (made by ml/export_for_web.py)
+  example_jira_export.csv  "Try an example file" on the import page
+ml/
+  input/                Final_Sprint_Dataset.csv, Sprint.csv
+  train_model.py        step 1: trains the model (same code as the notebook)
+  export_for_web.py     step 2: writes data/model.json and data/tawos.json
+  score_jira_export.py  optional: score a Jira CSV in Python
+samples/                Jira-format CSVs to import into the app
+build.py                step 3: builds dist/ from app/ and data/
+dist/                   built app (ready to use)
+```
+
+## Rebuild from scratch
+```
+pip install -r requirements.txt
+python ml/train_model.py      # expect: test F1 0.8295, AP 0.7408, threshold 0.33
+python ml/export_for_web.py
+python build.py
+```
+After editing `app/app.js` or `app/index.template.html`, only `python build.py` is needed.
+
+## How the app uses the model
+`ml/export_for_web.py` converts the XGBoost trees to JSON; `engine()` in `app/app.js` evaluates them in the browser and gives the same scores as Python
+(checked on all 14,854 records). Risk levels: Likely late ≥ 70%, Watch 50–70%, On track < 50%. The reasons shown per task come from each feature's
+contribution along the tree paths, translated into plain language.
+
+## Notes
+- Imported sprints are stored in the browser (localStorage) only.
+- A standard Jira CSV has no change history, so status changes, reassignments and priority changes count as 0 unless those columns are included.
+- The sample workspace is the public TAWOS Jira dataset; it has no task titles, owners or project names.
